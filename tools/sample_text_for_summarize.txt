@@ -1,0 +1,67 @@
+MOINUDDIN NAVALUR
+Bengaluru, Karnataka | 91+8147290278 | moinuddinnavalur6@gmail.com | LinkedIn| GitHub
+SUMMARY
+AI & Data Science Enthusiast with hands-on experience in building AI-powered document processing, OCR, and RAG-
+based systems using LLMs, GPT-4o, LangChain, and deep learning. Proven ability to design prompt-engineered extraction
+pipelines, semantic validation, and scalable GenAI applications with strong problem-solving and deployment skills.
+PROFESSIONAL EXPERIENCE
+KrtrimaIQ Cognitive Solutions Bangalore, Karnataka
+Data Science & Gen AI Internship Apr 2025 - Oct 2025
+INSURANCE POLICY PARSING & VALIDATION ENGINE | PYTHON, LLMS, LANGCHAIN, GEMINI, OPENAI
+ Processed scanned and digital insurance PDFs using pdfminer, Gemini OCR, LangChain, GPT.
+ Implemented section-wise document routing for accurate policy data extraction.
+ Built 15+ prompt-engineered extractors to generate structured JSON outputs.
+ Added embedding-based validation using SentenceTransformers to score and export CSV results.
+PROJECT – INDO BRIDGE PLATFORM
+ Built an AI-driven content generation system for text, images, and video creation.
+ Implemented OCR for handwritten and scanned documents, significantly enhancing accuracy.
+ Designed a multilingual translation system for text, documents, websites, and bulk content.
+ Technologies Used : RAG, Gen AI, Machine Learning & AI, Computer Vision, Natural Language Processing, OCR .
+PROJECT – PASSPORT INFORMATION EXTRACTION AND VERIFICATION
+ Developed an automated passport extraction pipeline for images and PDFs.
+Applied advanced OCR and image enhancement to handle low-quality scans.
+Built KYC validation to extract passport details (Name, DOB, Passport Number).
+Ensured passport data compliance with ICAO standards for reliability.
+Technologies Used : GPT 4o, LangChain, Docker, Python, Agentic Framework, Gemini
+PROJECT – MULTILINGUAL XTTS VOICE CLONING API
+Developed a Flask REST API enabling multilingual text-to-speech generation using Coqui XTTS v2.
+ Implemented dynamic voice cloning from user-uploaded speaker samples with support for multiple languages.
+ Technologies Used: Flask, Coqui XTTS v2, Python, REST API, Audio Processing, Deep Learning.
+Jain College of Engineering Hubli, Karnataka
+Student Jan 2025 - Mar 2025
+PROJECT – AI FOR DERMETOLOGY
+Project selected by the Karnataka State Council for Science and Technology for recognition.
+ Developed an AI-driven skin cancer detection system using InceptionNet V3 for accurate lesion classification.
+ Achieved - validation accuracy through deep learning and transfer learning on dermoscopic images.
+ Utilized TensorFlow, Keras, OpenCV, Scikit-learn, and Docker for scalable deployment.
+ Conducted model evaluation with metrics like precision, recall, F1-score, ensuring clinical reliability.
+ROOMAN TECHNOLOGIES Bangalore, Karnataka
+AI & ML Internship October 2024 -February 2025
+ Assisted in developing and optimizing machine learning models for real-world applications.
+ Pre-processed and analysed datasets to improve model performance and accuracy.
+ Implemented algorithms using Python, Tensor Flow, and Scikit-Learn
+ Collaborated with mentors to solve complex AI/ML problems and gain hands-on experience.
+PROJECT EXPERIENCE
+MEDICAL CHATBOT | LLMS, LANGCHAIN, PINECONE, FLASK, AWS November 2025
+ Built an end-to-end medical chatbot using LLMs, LangChain (RAG), and Pinecone for context-aware responses.
+ Applied prompt engineering to improve medical accuracy, safety, and response consistency.
+ Developed a Flask API and deployed on AWS using Docker and CI/CD for scalable production.
+SMART-NEWS-RESEARCHER | GENERATIVE AI February 2025
+ Built an AI-powered news research tool using Streamlit, Gemini AI, Newspaper3k.
+ Implemented NLP-based Q&A and summarization for key insights with source references.
+ Optimized real-time processing and accuracy through tuning and validation.
+Technical Skills : Exploratory Data Analysis, Machine Learning, NLP, OCR, Statistical Methods, TensorFlow , Scikit-
+Learn, OpenCV, Pandas, NumPy, Matplotlib, Tesseract OCR, PDFMiner, AWS, CICD.
+Languages: Python, R, SQL.
+Developers Tools: Vscode, Google colab , Jupiter Notebook, Pycharm, Git, Github.
+Administrative Tools: Ms Excel, Power BI, Power Point, Microsoft-Word, Google Sheets.
+Soft Skills: AI Collaboration, Strategic Problem-Solving, Clear Communicator , Agile Thinking.
+LICENSES & CERTIFICATIONS
+Data science and Artificial Intelligence - Apponix Academy
+Python for Data Science - Coursera
+Python - Infosys Springboard
+Sql Data Base Language - Udemy
+EDUCATION
+Visvesvaraya Technological University (VTU) Hubli, Karnataka
+JAIN COLLEGE OF ENGINEERING Graduation: July 2025
+B.E (Electronics and Communication)
