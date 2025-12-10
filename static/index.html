@@ -1,0 +1,67 @@
+﻿<!-- static/index.html -->
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>DataSmith GenAI - Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 24px auto; padding: 0 12px; }
+    textarea { width: 100%; height: 120px; }
+    .box { margin: 12px 0; }
+    .result { white-space: pre-wrap; background:#f6f6f6; padding:10px; border-radius:6px; }
+    label { font-weight: bold; display:block; margin-bottom:6px; }
+    button { padding: 8px 14px; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <h2>DataSmith GenAI — Demo</h2>
+  <p>Paste text or upload a PDF / image (JPG/PNG). Outputs are text-only.</p>
+
+  <div class="box">
+    <label for="text_input">Paste text (optional)</label>
+    <textarea id="text_input" placeholder="Or upload a file..."></textarea>
+  </div>
+
+  <div class="box">
+    <label for="file_input">Upload file (optional)</label>
+    <input id="file_input" type="file" accept=".pdf,image/png,image/jpeg" />
+  </div>
+
+  <div class="box">
+    <button id="submit_btn">Process</button>
+  </div>
+
+  <h3>Extracted Text</h3>
+  <div id="extracted" class="result">—</div>
+
+  <h3>Next Action / Follow-up</h3>
+  <div id="followup" class="result">—</div>
+
+  <h3>Final Result</h3>
+  <div id="final" class="result">—</div>
+
+<script>
+document.getElementById("submit_btn").addEventListener("click", async () => {
+  const fileInput = document.getElementById("file_input");
+  const textInput = document.getElementById("text_input").value;
+  const form = new FormData();
+  if (fileInput.files.length > 0) {
+    form.append("file", fileInput.files[0]);
+  }
+  if (textInput && textInput.trim().length > 0) {
+    form.append("text_input", textInput);
+  }
+  const res = await fetch("/process", { method: "POST", body: form });
+  const j = await res.json();
+  document.getElementById("extracted").textContent = j.extracted_text || "—";
+  if (j.next_action === "clarify") {
+    document.getElementById("followup").textContent = j.follow_up_question;
+    document.getElementById("final").textContent = "Awaiting clarification from user.";
+  } else {
+    document.getElementById("followup").textContent = "Proceeding with intent: " + (j.intent || "unknown");
+    document.getElementById("final").textContent = JSON.stringify(j.final_result, null, 2) || "—";
+  }
+});
+</script>
+</body>
+</html>
